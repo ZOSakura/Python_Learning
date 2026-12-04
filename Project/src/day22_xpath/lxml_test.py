@@ -1,5 +1,5 @@
 from lxml import html
-with open('T:/VSCode/Windows_VSCode/Python/Project/src/day21_requests_basic/tiobe-index.html', 'r', encoding="UTF-8") as f:
+with open('T:/VSCode/Windows_VSCode/Python/Project/src/day22_xpath/tiobe-index.html', 'r', encoding="UTF-8") as f:
     content = f.read()
 #解析HTML内容
 tree = html.fromstring(content)
